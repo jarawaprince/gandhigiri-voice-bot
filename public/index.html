@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gandhigiri - Voice Bot 🕉️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Header with Gandhi Cartoon -->
+        <header>
+            <div class="gandhi-avatar">
+                <!-- Gandhi Cartoon Placeholder -->
+                <div class="gandhi-image">
+                    <div class="gandhi-placeholder">
+                        <div class="glasses">👓</div>
+                        <div class="peace-sign">✌️</div>
+                        <div class="tshirt-text">PEACE BRO</div>
+                    </div>
+                </div>
+            </div>
+            <h1>🕉️ Gandhigiri</h1>
+            <p class="tagline">Modern Gandhi for Modern Problems</p>
+        </header>
+
+        <!-- Step 1: Select Generation -->
+        <div id="step-generation" class="step active">
+            <h2>पहले बताओ - You belong to?</h2>
+            <div class="button-group">
+                <button class="generation-btn" data-gen="gen-alpha">
+                    🧒 Gen Alpha<br>
+                    <span>(2010-2025, Age 0-15)</span>
+                </button>
+                <button class="generation-btn" data-gen="gen-z">
+                    🧑 Gen Z<br>
+                    <span>(1997-2009, Age 16-28)</span>
+                </button>
+                <button class="generation-btn" data-gen="other-gen">
+                    👴 Other Gen<br>
+                    <span>(Millennials, Gen X, Boomers)</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 2: Select Topic -->
+        <div id="step-topic" class="step">
+            <h2>Aaj kis topic pe baat karni hai?</h2>
+            <div class="topics-grid">
+                <button class="topic-btn" data-topic="timepass">
+                    🎮 Timepass<br>
+                    <span>Random fun chat</span>
+                </button>
+                <button class="topic-btn" data-topic="social-wala">
+                    📱 Social Wala<br>
+                    <span>Instagram, FOMO, etc.</span>
+                </button>
+                <button class="topic-btn" data-topic="study-wala">
+                    📚 Study Wala<br>
+                    <span>Padhai, career stress</span>
+                </button>
+                <button class="topic-btn" data-topic="boomers-bombs">
+                    💣 Boomers Bombs<br>
+                    <span>Generation gap issues</span>
+                </button>
+                <button class="topic-btn" data-topic="science-gyan">
+                    🔬 Science Gyan<br>
+                    <span>Rational thinking</span>
+                </button>
+                <button class="topic-btn" data-topic="stoic-gyan">
+                    🧘 Stoic Gyan<br>
+                    <span>Philosophy & peace</span>
+                </button>
+                <button class="topic-btn" data-topic="kuch-bhi">
+                    🎲 Kuch Bhi<br>
+                    <span>Open conversation</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 3: Voice Chat Interface -->
+        <div id="step-chat" class="step">
+            <div class="chat-header">
+                <button id="back-btn" class="back-btn">← Back</button>
+                <div class="selection-info">
+                    <span id="selected-gen"></span> | <span id="selected-topic"></span>
+                </div>
+            </div>
+
+            <!-- Status Messages -->
+            <div id="status" class="status">Click microphone to speak</div>
+
+            <!-- Record Button -->
+            <div class="record-container">
+                <button id="record-btn" class="record-btn">
+                    <span class="mic-icon">🎤</span>
+                    <span class="btn-text">Hold to Record</span>
+                </button>
+            </div>
+
+            <!-- Conversation Display -->
+            <div id="conversation" class="conversation">
+                <div class="message gandhi-greeting">
+                    <strong>Gandhi:</strong> Namaste! 🙏 Apna sawal poochho, main sun raha hoon.
+                </div>
+            </div>
+
+            <!-- Audio Player (Hidden) -->
+            <audio id="audio-player" style="display: none;"></audio>
+        </div>
+
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loading" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p>Processing...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
